@@ -1,7 +1,7 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101B30,100:2563EB&height=220&section=header&text=MAEEZSCRIPT&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Development%20%7C%20SaaS%20%7C%20AI%20Automation&descAlignY=60&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101B30,100:2563EB&height=220&section=header&text=MaeezScript&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Development%20%7C%20SaaS%20%7C%20AI%20Automation&descAlignY=60&descSize=18"/>
 <div align="center">
 
-# MAEEZSCRIPT
+# MaeezScript
 
 ### Building Digital Solutions for Modern Businesses
 
@@ -17,7 +17,7 @@
 
 ## About Us
 
-MAEEZSCRIPT is an independent software development
+MaeezScript is an independent software development
 brand focused on building modern, scalable and
 affordable digital solutions for businesses.
 
@@ -37,11 +37,11 @@ technology, automation and innovative software.
 
 | Product | Description |
 | :--- | :--- |
-| MAEEZ Menu | Digital QR menus and restaurant ordering |
-| MAEEZ Creative AI | AI product photography and marketing |
-| MAEEZ StoreBuilder | Automatic business website builder |
-| MAEEZ Assistant | AI customer enquiry automation |
-| MAEEZ Quote | Smart quotation and catalogue generator |
+| Maeez Menu | Digital QR menus and restaurant ordering |
+| Maeez Creative AI | AI product photography and marketing |
+| Maeez StoreBuilder | Automatic business website builder |
+| Maeez Assistant | AI customer enquiry automation |
+| Maeez Quote | Smart quotation and catalogue generator |
 
 Our product ecosystem is currently under development.
 
@@ -67,7 +67,7 @@ software that solves real-world business problems.
 
 <div align="center">
 
-**MAEEZSCRIPT**
+**MaeezScript**
 
 Building Today. Innovating Tomorrow.
 
