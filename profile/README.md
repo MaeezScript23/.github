@@ -1,4 +1,4 @@
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101B30,100:2563EB&height=220&section=header&text=MAEEZSCRIPT&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Development%20%7C%20SaaS%20%7C%20AI%20Automation&descAlignY=60&descSize=18"/>
 <div align="center">
 
 # MAEEZSCRIPT
